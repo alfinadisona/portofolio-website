@@ -5,7 +5,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <title>Fin Disona | IT Specialist</title>
+    <title>Alfin Adisona | IT Specialist</title>
 
     <link rel="stylesheet" href="css/style.css">
 </head>
@@ -15,7 +15,8 @@
     <!-- Navigation -->
     <header>
         <nav>
-            <a href="#home">Fin Disona</a>
+
+            <a href="#home">Alfin Adisona</a>
 
             <div>
                 <a href="#about">About</a>
@@ -25,27 +26,30 @@
                 <a href="#certifications">Certifications</a>
                 <a href="#contact">Contact</a>
             </div>
+
+            <div class="language-switch">
+                <button id="lang-en">EN</button>
+                <button id="lang-id">ID</button>
+            </div>
         </nav>
     </header>
 
-
+    
     <!-- Hero -->
     <main>
 
         <section id="home">
 
-            <p>IT SPECIALIST</p>
-
-            <h1>
-                Fin Disona
+            <h1 id="hero-name">
+                Alfin Adisona
             </h1>
 
-            <h2>
-                IT Support | ERP System Support |
+            <h2 id="hero-title">
+                IT Support | ERP Support |
                 Infrastructure & Automation
             </h2>
 
-            <p>
+            <p id="hero-description">
                 IT professional focused on ERP systems,
                 infrastructure, networking, cloud,
                 automation, and business process digitalization.
@@ -163,60 +167,13 @@
 
         </section>
 
-
         <section id="projects">
 
     <h2>Projects</h2>
 
-    <div class="project-grid">
-
-        <article class="project-card">
-
-            <h3>Network Monitoring Implementation</h3>
-
-            <p>
-                Implementation of network and infrastructure
-                monitoring using PRTG and Zabbix.
-            </p>
-
-            <p>
-                PRTG · Zabbix · SNMP · Networking
-            </p>
-
-        </article>
-
-
-        <article class="project-card">
-
-            <h3>Linux Server & PostgreSQL</h3>
-
-            <p>
-                Linux server infrastructure and
-                PostgreSQL database environment.
-            </p>
-
-            <p>
-                Linux · Ubuntu · PostgreSQL · SQL
-            </p>
-
-        </article>
-
-
-        <article class="project-card">
-
-            <h3>Business Process Digitalization</h3>
-
-            <p>
-                Digitalization and automation of
-                previously manual business processes.
-            </p>
-
-            <p>
-                Automation · n8n · Python · API
-            </p>
-
-        </article>
-
+    <div
+        id="project-container"
+        class="project-grid">
     </div>
 
 </section>
@@ -263,6 +220,8 @@
 
     </footer>
 
-</body>
+    <script src="js/main.js"></script>
+
+</body> 
 
 </html>
