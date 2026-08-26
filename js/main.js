@@ -33,33 +33,43 @@ langID.addEventListener("click", function () {
 const projects = [
     {
         title: "Network Monitoring Implementation",
-        description:
-            "Implementation of network and infrastructure monitoring using PRTG and Zabbix.",
+        problem:
+            "Limited visibility into network and device availability.",
+        solution:
+            "Implemented network and infrastructure monitoring.",
         technologies:
-            "PRTG · Zabbix · SNMP · Networking"
+            "PRTG · Zabbix · SNMP · Networking",
+        result:
+            "Improved monitoring visibility and troubleshooting."
     },
 
     {
         title: "Linux Server & PostgreSQL",
-        description:
-            "Linux server infrastructure and PostgreSQL database environment.",
+        problem:
+            "Need for a centralized server and database environment.",
+        solution:
+            "Configured a Linux server with PostgreSQL.",
         technologies:
-            "Linux · Ubuntu · PostgreSQL · SQL"
+            "Linux · Ubuntu · PostgreSQL · SQL",
+        result:
+            "Provided a structured environment for application services."
     },
 
     {
         title: "Business Process Digitalization",
-        description:
-            "Digitalization and automation of previously manual business processes.",
+        problem:
+            "Several operational processes were still performed manually.",
+        solution:
+            "Introduced digital workflows and automation.",
         technologies:
-            "Automation · n8n · Python · API"
+            "n8n · Python · REST API",
+        result:
+            "Reduced repetitive manual work."
     }
 ];
 
-
 const projectContainer =
     document.getElementById("project-container");
-
 
 projects.forEach(function (project) {
 
@@ -72,14 +82,50 @@ projects.forEach(function (project) {
         <h3>${project.title}</h3>
 
         <p>
-            ${project.description}
+            <strong>Problem:</strong>
+            ${project.problem}
         </p>
 
         <p>
+            <strong>Solution:</strong>
+            ${project.solution}
+        </p>
+
+        <p>
+            <strong>Technology:</strong>
             ${project.technologies}
+        </p>
+
+        <p>
+            <strong>Result:</strong>
+            ${project.result}
         </p>
     `;
 
     projectContainer.appendChild(card);
+});
+
+const menuToggle =
+    document.getElementById("menu-toggle");
+
+const navLinks =
+    document.getElementById("nav-links");
+
+menuToggle.addEventListener("click", function () {
+
+    navLinks.classList.toggle("active");
+
+});
+
+const navItems =
+    document.querySelectorAll(".nav-links a");
+
+navItems.forEach(function (item) {
+
+    item.addEventListener("click", function () {
+
+        navLinks.classList.remove("active");
+
+    });
 
 });
