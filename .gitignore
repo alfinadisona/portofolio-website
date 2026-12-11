@@ -1,12 +1,18 @@
-# VS Code
+# Editor
 .vscode/
 
 # Operating System
 .DS_Store
 Thumbs.db
 
-# Environment
+# Environment variables
 .env
+.env.local
+.env.*.local
+
+# Node dependencies & local driver copy
+node_modules/
+database/
 
 # Python
 __pycache__/
@@ -14,12 +20,9 @@ __pycache__/
 .venv/
 venv/
 
-# Node
-node_modules/
-
 # Logs
 *.log
 
-# Database backup
+# Database backups
 *.sql
 *.dump

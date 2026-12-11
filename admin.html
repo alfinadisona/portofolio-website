@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Panel Admin Proyek | Alfin Adisona</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600&family=IBM+Plex+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+        rel="stylesheet"
+    >
+    <link rel="stylesheet" href="css/admin.css">
+    <script>
+        (function () {
+            try {
+                var saved = localStorage.getItem("portfolio-theme");
+                var prefersDark = window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches;
+                document.documentElement.setAttribute("data-theme", saved || (prefersDark ? "dark" : "light"));
+            } catch (e) {
+                document.documentElement.setAttribute("data-theme", "light");
+            }
+        })();
+    </script>
+</head>
+
+<body>
+    <header class="admin-header">
+        <nav class="admin-nav" aria-label="Navigasi panel admin">
+            <a href="index.html" class="back-link">Kembali ke Portofolio</a>
+            <button
+                type="button"
+                id="admin-theme-toggle"
+                class="btn btn-secondary btn-compact"
+                aria-label="Ubah tema warna"
+                aria-pressed="false"
+            >
+                Ubah Tema
+            </button>
+        </nav>
+    </header>
+
+    <main class="admin-container">
+        <div class="admin-intro">
+            <p class="admin-kicker">Pengelolaan Proyek</p>
+            <h1>Panel Admin Proyek</h1>
+            <p class="admin-subtitle">
+                Tambahkan atau hapus entri proyek yang ditampilkan pada halaman utama portofolio.
+            </p>
+        </div>
+
+        <section class="admin-panel" aria-labelledby="form-heading">
+            <h2 id="form-heading">Tambah Proyek Baru</h2>
+
+            <form id="project-form" novalidate>
+                <div class="form-grid">
+                    <div class="form-group">
+                        <label for="title">Judul Proyek *</label>
+                        <input type="text" id="title" name="title" required autocomplete="off">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="category">Kategori</label>
+                        <input type="text" id="category" name="category" placeholder="Contoh: Jaringan, ERP, Otomasi">
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label for="problem">Masalah</label>
+                    <textarea id="problem" name="problem" rows="3"></textarea>
+                </div>
+
+                <div class="form-group">
+                    <label for="solution">Solusi</label>
+                    <textarea id="solution" name="solution" rows="3"></textarea>
+                </div>
+
+                <div class="form-group">
+                    <label for="technologies">Teknologi</label>
+                    <input type="text" id="technologies" name="technologies" placeholder="Contoh: MikroTik, PostgreSQL, Python">
+                </div>
+
+                <div class="form-group">
+                    <label for="result">Hasil</label>
+                    <textarea id="result" name="result" rows="3"></textarea>
+                </div>
+
+                <div class="form-actions">
+                    <button type="submit" id="submit-project" class="btn btn-primary">
+                        Simpan Proyek
+                    </button>
+                    <p id="form-feedback" class="feedback-text" role="status" aria-live="polite"></p>
+                </div>
+            </form>
+        </section>
+
+        <section class="admin-panel" aria-labelledby="list-heading">
+            <div class="panel-header">
+                <h2 id="list-heading">Daftar Proyek Tersimpan</h2>
+                <button type="button" id="refresh-projects" class="btn btn-secondary btn-compact">
+                    Muat Ulang
+                </button>
+            </div>
+
+            <div id="admin-project-list" class="admin-list" aria-live="polite" aria-busy="true">
+                <div class="state-box" role="status">
+                    <p>Memuat daftar proyek...</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <script src="js/admin.js" defer></script>
+</body>
+
+</html>

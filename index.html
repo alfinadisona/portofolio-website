@@ -1,299 +1,489 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="id">
 
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta
+        name="description"
+        content="Portofolio Alfin Adisona, IT Support & ERP System Support dengan pengalaman pengelolaan jaringan LAN/WAN, Windows Server, ERP, MES, WMS, dan pemantauan mesin produksi berbasis IoT."
+    >
+    <title>Alfin Adisona | IT Support & ERP System Support</title>
 
-    <title>Alfin Adisona | IT Specialist</title>
-
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=IBM+Plex+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+        rel="stylesheet"
+    >
     <link rel="stylesheet" href="css/style.css">
+    <script>
+        (function () {
+            try {
+                var saved = localStorage.getItem("portfolio-theme");
+                var prefersDark = window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches;
+                document.documentElement.setAttribute("data-theme", saved || (prefersDark ? "dark" : "light"));
+            } catch (e) {
+                document.documentElement.setAttribute("data-theme", "light");
+            }
+        })();
+    </script>
 </head>
 
 <body>
+    <a class="skip-link" href="#main-content" data-i18n="skip_link">Lewati ke konten utama</a>
 
-    <!-- Navigation -->
-    <header>
-    <nav class="navbar">
-
-        <a href="#home" class="logo">
-            Fin Disona
-        </a>
-
-        <div class="nav-links" id="nav-links">
-            <a href="#about">About</a>
-            <a href="#skills">Skills</a>
-            <a href="#experience">Experience</a>
-            <a href="#projects">Projects</a>
-            <a href="#certifications">Certifications</a>
-            <a href="#contact">Contact</a>
-        </div>
-
-        <div class="nav-actions">
-            <button id="lang-en">EN</button>
-            <button id="lang-id">ID</button>
-
-            <button
-                id="menu-toggle"
-                class="menu-toggle">
-                ☰
-            </button>
-        </div>
-
-    </nav>
-</header>
-
-    
-    <!-- Hero -->
-    <main>
-
-        <section id="home">
-
-            <div class="hero-container">
-
-    <div class="hero-content">
-        <p>IT SPECIALIST</p>
-
-        <h1 id="hero-name">
-            Fin Disona
-        </h1>
-
-        <h2 id="hero-title">
-            IT Support | ERP System Support |
-            Infrastructure & Automation
-        </h2>
-
-        <p id="hero-description">
-            IT professional focused on ERP systems,
-            infrastructure, networking, cloud,
-            automation and business process digitalization.
-        </p>
-
-        <div class="hero-buttons">
-            <a href="#projects" class="btn primary">
-                View Projects
+    <header class="site-header">
+        <nav class="navbar" aria-label="Navigasi utama" data-i18n-aria-label="nav_aria">
+            <a href="#home" class="brand">
+                <span class="brand-mark" aria-hidden="true">AA</span>
+                <span class="brand-name">Alfin Adisona</span>
             </a>
 
-            <a href="assets/documents/CV.pdf"
-               class="btn secondary"
-               target="_blank">
-                Download CV
-            </a>
-        </div>
-    </div>
+            <div class="nav-links" id="nav-links">
+                <a href="#about" data-i18n="nav_about">Tentang</a>
+                <a href="#skills" data-i18n="nav_skills">Keahlian</a>
+                <a href="#experience" data-i18n="nav_experience">Pengalaman</a>
+                <a href="#projects" data-i18n="nav_projects">Proyek</a>
+                <a href="#certifications" data-i18n="nav_certifications">Sertifikasi</a>
+                <a href="#contact" data-i18n="nav_contact">Kontak</a>
+            </div>
 
-    <div class="hero-image">
-        <img
-            src="assets/images/profile.jpg"
-            alt="Fin Disona profile photo">
-    </div>
+            <div class="nav-actions">
+                <div class="lang-switch" role="group" aria-label="Pilihan bahasa" data-i18n-aria-label="lang_group_aria">
+                    <button type="button" id="lang-id" class="lang-btn" aria-pressed="true">ID</button>
+                    <button type="button" id="lang-en" class="lang-btn" aria-pressed="false">EN</button>
+                </div>
 
-</div>
+                <button
+                    type="button"
+                    id="theme-toggle"
+                    class="icon-btn"
+                    aria-label="Beralih ke mode gelap"
+                    aria-pressed="false"
+                >
+                    <span class="theme-icon" aria-hidden="true"></span>
+                </button>
 
+                <button
+                    type="button"
+                    id="menu-toggle"
+                    class="icon-btn menu-toggle"
+                    aria-label="Buka menu navigasi"
+                    aria-expanded="false"
+                    aria-controls="nav-links"
+                >
+                    <span class="menu-bars" aria-hidden="true"></span>
+                </button>
+            </div>
+        </nav>
+    </header>
+
+    <main id="main-content">
+        <section id="home" class="hero">
+            <div class="container hero-grid">
+                <div class="hero-copy">
+                    <p class="hero-kicker" data-i18n="hero_kicker">Tangerang Selatan, Banten</p>
+
+                    <h1 id="hero-name">Alfin Adisona</h1>
+
+                    <p id="hero-title" class="hero-role" data-i18n="hero_role">
+                        IT Support & ERP System Support untuk Operasional Manufaktur
+                    </p>
+
+                    <p id="hero-description" class="hero-lead" data-i18n="hero_description">
+                        Menangani dukungan teknis harian untuk 30+ pengguna aktif, kestabilan jaringan LAN/WAN, administrasi Windows Server, serta integrasi sistem ERP, MES, dan WMS agar operasional produksi berjalan lancar.
+                    </p>
+
+                    <div class="hero-actions">
+                        <a href="#projects" class="btn btn-primary" data-i18n="cta_projects">
+                            Lihat Proyek
+                        </a>
+                        <a
+                            href="assets/documents/CV_ALFIN.pdf"
+                            class="btn btn-secondary"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            data-i18n="cta_cv"
+                        >
+                            Unduh CV (PDF)
+                        </a>
+                    </div>
+
+                    <dl class="hero-meta">
+                        <div>
+                            <dt data-i18n="meta_focus_label">Fokus Kerja</dt>
+                            <dd data-i18n="meta_focus_value">ERP, MES, WMS, Jaringan & Infrastruktur</dd>
+                        </div>
+                        <div>
+                            <dt data-i18n="meta_current_label">Peran Saat Ini</dt>
+                            <dd>PT Yuju Indonesia</dd>
+                        </div>
+                    </dl>
+                </div>
+
+                <figure class="hero-portrait">
+                    <div class="portrait-frame">
+                        <img
+                            src="assets/image/Photo-Alfin.jpeg"
+                            alt="Foto profil Alfin Adisona"
+                            data-i18n-alt="portrait_alt"
+                            width="480"
+                            height="478"
+                            fetchpriority="high"
+                            decoding="async"
+                        >
+                    </div>
+                    <figcaption class="portrait-caption" data-i18n="portrait_caption">
+                        IT Support & ERP System Support, PT Yuju Indonesia
+                    </figcaption>
+                </figure>
+            </div>
         </section>
 
+        <section id="about" class="section">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-index" aria-hidden="true">01</span>
+                    <h2 data-i18n="about_heading">Tentang Saya</h2>
+                </div>
 
-        <!-- About -->
-        <section id="about">
+                <div class="about-layout">
+                    <div class="about-narrative">
+                        <p data-i18n="about_p1">
+                            Saya lulusan Teknik Komputer dan Jaringan yang bekerja langsung di lingkungan manufaktur. Tugas utama saya mencakup troubleshooting PC/laptop Windows, pemeliharaan jaringan internal, administrasi aplikasi ERP custom, dan koordinasi teknis bersama vendor.
+                        </p>
+                        <p data-i18n="about_p2">
+                            Selain menjaga kestabilan operasional harian dan memvalidasi data 72 mesin injection berbasis IoT, saya aktif mendalami Linux, PostgreSQL, Docker, cloud (AWS dan Cloudflare), serta otomasi alur kerja menggunakan Python dan n8n untuk mendukung digitalisasi proses bisnis.
+                        </p>
+                    </div>
 
-            <h2>About Me</h2>
-
-            <p>
-                I am an IT professional with experience in
-                IT Support and ERP System Support within a
-                manufacturing environment.
-            </p>
-
-            <p>
-                My interests include infrastructure,
-                networking, Linux, database systems,
-                cloud computing, automation, AI,
-                and business process digitalization.
-            </p>
-
+                    <dl class="fact-ledger">
+                        <div class="fact-row">
+                            <dt data-i18n="fact_location_label">Domisili</dt>
+                            <dd>Pakualam, Tangerang Selatan, Banten</dd>
+                        </div>
+                        <div class="fact-row">
+                            <dt data-i18n="fact_edu_label">Pendidikan</dt>
+                            <dd data-i18n="fact_edu_value">SMKN 1 Tangerang, Teknik Komputer dan Jaringan (2020 - 2023)</dd>
+                        </div>
+                        <div class="fact-row">
+                            <dt data-i18n="fact_scope_label">Cakupan Dukungan</dt>
+                            <dd data-i18n="fact_scope_value">30+ pengguna aktif, jaringan LAN/WAN, Windows Server, ERP/MES/WMS</dd>
+                        </div>
+                        <div class="fact-row">
+                            <dt data-i18n="fact_lang_label">Bahasa</dt>
+                            <dd data-i18n="fact_lang_value">Indonesia (Aktif), Inggris (Dasar, dokumentasi teknis)</dd>
+                        </div>
+                    </dl>
+                </div>
+            </div>
         </section>
 
+        <section id="skills" class="section">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-index" aria-hidden="true">02</span>
+                    <h2 data-i18n="skills_heading">Keahlian Teknis</h2>
+                </div>
 
-        <!-- Skills -->
-        <section id="skills">
+                <div class="skills-ledger">
+                    <article class="skill-group skill-group-primary">
+                        <h3 data-i18n="skill_support_title">IT Support & Helpdesk</h3>
+                        <p class="skill-summary" data-i18n="skill_support_desc">
+                            Penanganan perangkat harian, dukungan jarak jauh, dan penyelesaian keluhan pengguna lintas divisi.
+                        </p>
+                        <ul class="skill-tags">
+                            <li>Windows OS</li>
+                            <li>Hardware Troubleshooting</li>
+                            <li>Printer & Scanner</li>
+                            <li>AnyDesk & TeamViewer</li>
+                            <li>End-User Support</li>
+                        </ul>
+                    </article>
 
-    <h2>Technical Skills</h2>
+                    <article class="skill-group skill-group-primary">
+                        <h3 data-i18n="skill_erp_title">ERP & Sistem Bisnis</h3>
+                        <p class="skill-summary" data-i18n="skill_erp_desc">
+                            Administrasi sistem internal manufaktur, validasi data produksi, pelatihan pengguna, dan dokumentasi SOP.
+                        </p>
+                        <ul class="skill-tags">
+                            <li>ERP Custom</li>
+                            <li>MES</li>
+                            <li>WMS</li>
+                            <li>Functional Support</li>
+                            <li>Dokumentasi SOP</li>
+                        </ul>
+                    </article>
 
-    <div class="skills-grid">
+                    <article class="skill-group">
+                        <h3 data-i18n="skill_network_title">Jaringan & Monitoring</h3>
+                        <ul class="skill-tags">
+                            <li>TCP/IP & LAN/WAN</li>
+                            <li>VLAN & Routing</li>
+                            <li>MikroTik (Winbox)</li>
+                            <li>Cisco & D-Link</li>
+                            <li>TP-Link Access Point</li>
+                            <li>PRTG & Wireshark</li>
+                        </ul>
+                    </article>
 
-        <article class="skill-card">
-            <h3>IT Support</h3>
-            <p>
-                Windows, Hardware Troubleshooting,
-                Printer, User Support
-            </p>
-        </article>
+                    <article class="skill-group">
+                        <h3 data-i18n="skill_infra_title">Infrastruktur</h3>
+                        <ul class="skill-tags">
+                            <li>Windows Server</li>
+                            <li>Linux</li>
+                            <li>Docker</li>
+                            <li>Virtualization</li>
+                            <li>File Sharing & Akses User</li>
+                        </ul>
+                    </article>
 
-        <article class="skill-card">
-            <h3>ERP & Business Systems</h3>
-            <p>
-                ERP, MES, WMS,
-                Functional Support,
-                Business Process
-            </p>
-        </article>
+                    <article class="skill-group">
+                        <h3 data-i18n="skill_db_title">Basis Data</h3>
+                        <ul class="skill-tags">
+                            <li>PostgreSQL</li>
+                            <li>SQL</li>
+                            <li>Administrasi & Validasi Data</li>
+                        </ul>
+                    </article>
 
-        <article class="skill-card">
-            <h3>Infrastructure</h3>
-            <p>
-                Linux, Windows Server,
-                Docker, Virtualization
-            </p>
-        </article>
-
-        <article class="skill-card">
-            <h3>Networking</h3>
-            <p>
-                TCP/IP, VLAN, Routing,
-                MikroTik, Cisco, Wireshark
-            </p>
-        </article>
-
-        <article class="skill-card">
-            <h3>Database</h3>
-            <p>
-                PostgreSQL, SQL
-            </p>
-        </article>
-
-        <article class="skill-card">
-            <h3>Automation & Cloud</h3>
-            <p>
-                n8n, Python, REST API,
-                AWS, Cloudflare
-            </p>
-        </article>
-
-    </div>
-
-</section>
-
-        <!-- Experience -->
-        <section id="experience">
-
-    <h2>Experience</h2>
-
-    <div class="timeline">
-
-        <article class="timeline-item">
-
-            <p class="timeline-date">
-                2024 — Present
-            </p>
-
-            <h3>
-                IT Support & ERP System Support
-            </h3>
-
-            <p class="timeline-company">
-                Manufacturing Company
-            </p>
-
-            <ul>
-                <li>
-                    Provide IT infrastructure
-                    and end-user support.
-                </li>
-
-                <li>
-                    Support ERP, MES and WMS
-                    business systems.
-                </li>
-
-                <li>
-                    Troubleshoot network,
-                    system and database issues.
-                </li>
-
-                <li>
-                    Support process digitalization
-                    and system improvement.
-                </li>
-            </ul>
-
-        </article>
-
-    </div>
-
-</section>
-
-        <section id="projects">
-
-    <h2>Projects</h2>
-
-    <div
-        id="project-container"
-        class="project-grid">
-    </div>
-
-</section>
-
-        <!-- Certifications -->
-        <section id="certifications">
-
-            <h2>Certifications</h2>
-
-            <ul>
-                <li>BNSP</li>
-                <li>Coursera</li>
-                <li>AWS</li>
-            </ul>
-
+                    <article class="skill-group">
+                        <h3 data-i18n="skill_auto_title">Otomasi, Cloud & Web</h3>
+                        <ul class="skill-tags">
+                            <li>n8n</li>
+                            <li>Python</li>
+                            <li>REST API</li>
+                            <li>AWS</li>
+                            <li>Cloudflare</li>
+                            <li>WordPress</li>
+                        </ul>
+                    </article>
+                </div>
+            </div>
         </section>
 
+        <section id="experience" class="section">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-index" aria-hidden="true">03</span>
+                    <h2 data-i18n="exp_heading">Pengalaman Kerja</h2>
+                </div>
 
-        <!-- Contact -->
-        <section id="contact">
+                <div class="experience-list">
+                    <article class="experience-entry">
+                        <div class="experience-meta">
+                            <p class="experience-period" data-i18n="exp1_period">Agustus 2023 - Saat ini</p>
+                            <p class="experience-company">PT Yuju Indonesia</p>
+                            <p class="experience-sector" data-i18n="exp1_sector">Manufaktur</p>
+                        </div>
 
-    <h2>Let's Connect</h2>
+                        <div class="experience-body">
+                            <h3>IT Support & ERP System Support</h3>
+                            <ul class="experience-points">
+                                <li data-i18n="exp1_b1">
+                                    Memberikan dukungan teknis harian untuk 30+ pengguna aktif (PC/laptop Windows, jaringan LAN/WAN, dan sistem ERP) dengan 10 hingga 15 permintaan per bulan yang mayoritas terselesaikan kurang dari 24 jam.
+                                </li>
+                                <li data-i18n="exp1_b2">
+                                    Melakukan konfigurasi dan troubleshooting router MikroTik, switch D-Link, access point TP-Link, serta operasional Windows Server untuk file sharing dan pengelolaan akses internal.
+                                </li>
+                                <li data-i18n="exp1_b3">
+                                    Menjaga konektivitas jaringan bagi operasional ERP, MES, dan WMS serta berkoordinasi dengan vendor ERP untuk pembaruan dan penyelesaian isu teknis.
+                                </li>
+                                <li data-i18n="exp1_b4">
+                                    Memantau dan memvalidasi data 72 mesin injection berbasis IoT agar catatan produksi di sistem sesuai dengan kondisi lapangan.
+                                </li>
+                                <li data-i18n="exp1_b5">
+                                    Melatih pengguna terkait pemakaian ERP, menyusun dokumentasi SOP operasional, serta mengembangkan dan mengelola website company profile perusahaan.
+                                </li>
+                            </ul>
+                        </div>
+                    </article>
 
-    <p>
-        Interested in discussing IT infrastructure,
-        ERP systems, networking, cloud or automation?
-        Feel free to contact me.
-    </p>
+                    <article class="experience-entry">
+                        <div class="experience-meta">
+                            <p class="experience-period" data-i18n="exp2_period">April 2022 - Juni 2022</p>
+                            <p class="experience-company">PT Telkom Indonesia</p>
+                            <p class="experience-sector" data-i18n="exp2_sector">Telekomunikasi (Magang)</p>
+                        </div>
 
-    <div class="contact-links">
+                        <div class="experience-body">
+                            <h3>Customer Data Support Intern</h3>
+                            <ul class="experience-points">
+                                <li data-i18n="exp2_b1">
+                                    Memvalidasi lebih dari 100 data pelanggan pada sistem berdasarkan hasil kunjungan lapangan agar sesuai dengan kondisi aktual.
+                                </li>
+                                <li data-i18n="exp2_b2">
+                                    Memperbarui dan memverifikasi kelengkapan data pelanggan secara berkala hingga sekitar 500 data per minggu di sistem internal.
+                                </li>
+                                <li data-i18n="exp2_b3">
+                                    Menyusun 100+ laporan validasi, dokumentasi perubahan, dan rekap mingguan menggunakan Microsoft Excel dan Google Docs.
+                                </li>
+                            </ul>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
 
-        <a href="mailto:email@example.com">
-            Email
-        </a>
+        <section id="projects" class="section">
+            <div class="container">
+                <div class="section-header section-header-split">
+                    <div class="section-header-title">
+                        <span class="section-index" aria-hidden="true">04</span>
+                        <h2 data-i18n="projects_heading">Proyek</h2>
+                    </div>
+                    <p class="section-note" data-i18n="projects_intro">
+                        Catatan proyek teknis yang dikelola melalui database PostgreSQL beserta masalah, solusi, dan hasilnya.
+                    </p>
+                </div>
 
-        <a
-            href="#"
-            target="_blank">
-            LinkedIn
-        </a>
+                <div
+                    id="projects-filters"
+                    class="project-filters"
+                    role="group"
+                    aria-label="Filter kategori proyek"
+                    data-i18n-aria-label="projects_filter_aria"
+                    hidden
+                ></div>
 
-        <a
-            href="#"
-            target="_blank">
-            GitHub
-        </a>
+                <div
+                    id="projects-container"
+                    class="projects-list"
+                    aria-live="polite"
+                    aria-busy="true"
+                >
+                    <div class="state-box state-loading" role="status">
+                        <p data-i18n="projects_loading">Memuat daftar proyek dari server...</p>
+                    </div>
+                </div>
+            </div>
+        </section>
 
-    </div>
+        <section id="certifications" class="section">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-index" aria-hidden="true">05</span>
+                    <h2 data-i18n="cert_heading">Sertifikasi & Pelatihan</h2>
+                </div>
 
-</section>
+                <ul class="cert-list">
+                    <li class="cert-row">
+                        <span class="cert-issuer">BNSP</span>
+                        <span class="cert-title" data-i18n="cert_bnsp_title">
+                            Sertifikasi Kompetensi Teknik Komputer dan Jaringan (Badan Nasional Sertifikasi Profesi)
+                        </span>
+                        <span class="cert-year">2023</span>
+                    </li>
+                    <li class="cert-row">
+                        <span class="cert-issuer">Coursera</span>
+                        <span class="cert-title" data-i18n="cert_coursera_title">
+                            Pelatihan & kursus teknis daring
+                        </span>
+                        <span class="cert-year" data-i18n="cert_recorded">Tercatat</span>
+                    </li>
+                    <li class="cert-row">
+                        <span class="cert-issuer">AWS</span>
+                        <span class="cert-title" data-i18n="cert_aws_title">
+                            Pembelajaran & pelatihan komputasi awan
+                        </span>
+                        <span class="cert-year" data-i18n="cert_recorded">Tercatat</span>
+                    </li>
+                </ul>
+            </div>
+        </section>
 
+        <section id="contact" class="section section-contact">
+            <div class="container contact-layout">
+                <div class="contact-copy">
+                    <div class="section-header">
+                        <span class="section-index" aria-hidden="true">06</span>
+                        <h2 data-i18n="contact_heading">Kontak</h2>
+                    </div>
+
+                    <p class="contact-lead" data-i18n="contact_lead">
+                        Terbuka untuk diskusi seputar peran IT Support, administrasi ERP/MES/WMS, infrastruktur jaringan, maupun proyek digitalisasi proses internal.
+                    </p>
+
+                    <div class="contact-actions">
+                        <a href="mailto:alfinadisona@gmail.com" class="btn btn-primary" data-i18n="contact_email_cta">
+                            Kirim Email
+                        </a>
+                        <button
+                            type="button"
+                            id="copy-email"
+                            class="btn btn-secondary"
+                            data-email="alfinadisona@gmail.com"
+                            data-i18n="contact_copy_cta"
+                        >
+                            Salin Alamat Email
+                        </button>
+                    </div>
+
+                    <p id="copy-feedback" class="copy-feedback" role="status" aria-live="polite"></p>
+                </div>
+
+                <dl class="contact-channels">
+                    <div class="channel-row">
+                        <dt>Email</dt>
+                        <dd>
+                            <a href="mailto:alfinadisona@gmail.com">alfinadisona@gmail.com</a>
+                        </dd>
+                    </div>
+                    <div class="channel-row">
+                        <dt>LinkedIn</dt>
+                        <dd>
+                            <a
+                                href="https://www.linkedin.com/in/alfin-adisona"
+                                target="_blank"
+                                rel="noopener noreferrer"
+                            >
+                                linkedin.com/in/alfin-adisona
+                            </a>
+                        </dd>
+                    </div>
+                    <div class="channel-row">
+                        <dt>GitHub</dt>
+                        <dd>
+                            <a
+                                href="https://github.com/alfinadisona"
+                                target="_blank"
+                                rel="noopener noreferrer"
+                            >
+                                github.com/alfinadisona
+                            </a>
+                        </dd>
+                    </div>
+                    <div class="channel-row">
+                        <dt data-i18n="contact_cv_label">Curriculum Vitae</dt>
+                        <dd>
+                            <a
+                                href="assets/documents/CV_ALFIN.pdf"
+                                target="_blank"
+                                rel="noopener noreferrer"
+                                data-i18n="contact_cv_link"
+                            >
+                                Buka CV_ALFIN.pdf
+                            </a>
+                        </dd>
+                    </div>
+                    <div class="channel-row">
+                        <dt data-i18n="fact_location_label">Domisili</dt>
+                        <dd>Tangerang Selatan, Banten</dd>
+                    </div>
+                </dl>
+            </div>
+        </section>
     </main>
 
-
-    <!-- Footer -->
-    <footer>
-
-        <p>
-            © 2026 Fin Disona. All rights reserved.
-        </p>
-
+    <footer class="site-footer">
+        <div class="container footer-row">
+            <p data-i18n="footer_copy">© 2026 Alfin Adisona. Dibangun untuk dokumentasi pengalaman dan proyek IT.</p>
+            <a href="#home" class="back-to-top" data-i18n="footer_top">Kembali ke atas</a>
+        </div>
     </footer>
 
-    <script src="js/main.js"></script>
-
-</body> 
+    <script src="js/main.js" defer></script>
+</body>
 
 </html>
